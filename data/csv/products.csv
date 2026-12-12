@@ -39,7 +39,7 @@ https://www.global.jdsports.com/product/grey-reebok-athletic-joggers/19768991_jd
 https://www.global.jdsports.com/product/grey-reebok-athletic-hoodie/19768926_jdsportsjx/,Reebok Athletic Hoodie,6000,9000,33.3,2500,0,-3500,D,False,False,False
 https://www.global.jdsports.com/product/red-reebok-athletic-joggers/19768922_jdsportsjx/,Reebok Athletic Joggers,5000,8000,37.5,2500,0,-2500,D,False,False,False
 https://www.global.jdsports.com/product/green-adidas-originals-waffle-hoodie/19766857_jdsportsjx/,adidas Originals Waffle Hoodie,9000,12000,25.0,8500,0,-500,D,False,False,False
-https://www.global.jdsports.com/product/grey-nike-v5-rnr/19766791_jdsportsjx/,Nike V5 RNR,11000,16000,31.2,0,0,0,?,True,False,False
+https://www.global.jdsports.com/product/grey-nike-v5-rnr/19766791_jdsportsjx/,Nike V5 RNR,11000,16000,31.2,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/grey-the-north-face-surgent-tracksuit/19764913_jdsportsjx/,The North Face Surgent Tracksuit,16000,26000,38.5,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/black-adidas-originals-aston-villa-fc-202627-away-shirt/19761415_jdsportsjx/,adidas Originals Aston Villa FC 2026/27 Away Shirt,10000,17000,41.2,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/black-the-north-face-surgent-tracksuit/19761244_jdsportsjx/,The North Face Surgent Tracksuit,18000,26000,30.8,0,0,0,?,False,False,False
@@ -73,6 +73,7 @@ https://www.global.jdsports.com/product/black-fila-trexler-n3/19755871_jdsportsj
 https://www.global.jdsports.com/product/pink-nike-3-pack-elevated-14-socks/19754727_jdsportsjx/,Nike 3-Pack Elevated 1/4 Socks,2000,3600,44.4,2800,0,800,D,False,False,False
 https://www.global.jdsports.com/product/blue-fred-perry-twin-tipped-polo-shirt/19751425_jdsportsjx/,Fred Perry Twin Tipped Polo Shirt,12000,16000,25.0,3500,0,-8500,D,False,False,False
 https://www.global.jdsports.com/product/white-nike-v5-rnr/19745357_jdsportsjx/,Nike V5 RNR,12000,16000,25.0,0,0,0,?,False,False,False
+https://www.global.jdsports.com/product/black-reebok-classic-nylon-89/19712004_jdsportsjx/,Reebok Classic Nylon 89,7000,14000,50.0,4500,0,-2500,D,False,False,False
 https://www.global.jdsports.com/product/grey-adidas-originals-campus-00s-beta/19677237_jdsportsjx/,adidas Originals Campus 00s Beta,10000,18000,44.4,8500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/grey-adidas-originals-campus-00s-beta/19667709_jdsportsjx/,adidas Originals Campus 00s Beta,10000,18000,44.4,8500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/black-nike-air-max-alpha-trainer-6/19647439_jdsportsjx/,Nike Air Max Alpha Trainer 6,10000,16000,37.5,4500,0,-5500,D,False,False,False
@@ -91,7 +92,6 @@ https://www.global.jdsports.com/product/grey-nike-academy-shorts/19755756_jdspor
 https://www.global.jdsports.com/product/grey-adidas-colour-block-hoodie/19750740_jdsportsjx/,adidas Colour Block Hoodie,5000,8000,37.5,3500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/black-puma-darter-tech/19737138_jdsportsjx/,PUMA Darter Tech,6000,12000,50.0,3500,0,-2500,D,False,False,False
 https://www.global.jdsports.com/product/black-puma-core-sportswear-hoodie/19714769_jdsportsjx/,PUMA Core Sportswear Hoodie,5000,10000,50.0,3500,0,-1500,D,False,False,False
-https://www.global.jdsports.com/product/black-reebok-classic-nylon-89/19712004_jdsportsjx/,Reebok Classic Nylon 89,7000,14000,50.0,4500,0,-2500,D,False,False,False
 https://www.global.jdsports.com/product/white-jordan-swoosh-t-shirt/19708736_jdsportsjx/,Jordan Swoosh T-Shirt,4000,5600,28.6,2500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/black-nike-air-max-tl-25/19696891_jdsportsjx/,Nike Air Max TL 2.5,22000,33000,33.3,6000,0,-16000,D,False,False,False
 https://www.global.jdsports.com/product/black-nike-p-6000/19674373_jdsportsjx/,Nike P-6000,14000,22000,36.4,6500,0,-7500,D,False,False,False
@@ -321,6 +321,7 @@ https://www.global.jdsports.com/product/grey-new-era-mlb-la-dodgers-hoodie/19768
 https://www.global.jdsports.com/product/white-nike-tech-shori-performance-hoodie/19768911_jdsportsjx/,Nike Tech Shori Performance Hoodie,20000,33000,39.4,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/beige-nike-v5-rnr/19768738_jdsportsjx/,Nike V5 RNR,11000,16000,31.2,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/green-columbia-mountain-fleece-hoodie/19767714_jdsportsjx/,Columbia Mountain Fleece Hoodie,12000,22000,45.5,3500,0,-8500,D,False,False,False
+https://www.global.jdsports.com/product/blue-the-north-face-mountain-athletics-14-zip-poly-fleece-top/19767704_jdsportsjx/,The North Face Mountain Athletics 1/4 Zip Poly Fleece Top,12000,16000,25.0,4500,0,-7500,D,False,False,False
 https://www.global.jdsports.com/product/white-columbia-snowy-peaks-heavy-t-shirt/19767693_jdsportsjx/,Columbia Snowy Peaks Heavy T-Shirt,4000,7000,42.9,2800,0,-1200,D,False,False,False
 https://www.global.jdsports.com/product/green-adidas-originals-aston-villa-fc-202627-goalkeeper-shirt/19766470_jdsportsjx/,adidas Originals Aston Villa FC 2026/27 Goalkeeper Shirt,10000,17000,41.2,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/blue-adidas-originals-arsenal-fc-eqt-sweatshirt/19765185_jdsportsjx/,adidas Originals Arsenal FC EQT Sweatshirt,12000,16000,25.0,3500,0,-8500,D,False,False,False
@@ -475,7 +476,6 @@ https://www.global.jdsports.com/product/brown-nike-varsity-t-shirt/19758252_jdsp
 https://www.global.jdsports.com/product/brown-nike-varsity-joggers/19758247_jdsportsjx/,Nike Varsity Joggers,8000,10000,20.0,2500,0,-5500,D,False,False,False
 https://www.global.jdsports.com/product/white-nike-tabi-quarter-socks/19758217_jdsportsjx/,Nike Tabi Quarter Socks,2000,3000,33.3,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/blue-under-armour-tech-storm-t-shirt/19755886_jdsportsjx/,Under Armour Tech Storm T-Shirt,4400,6400,31.2,2500,0,-1900,D,False,False,False
-https://www.global.jdsports.com/product/blue-nike-x-nocta-fleece-hoodie/19755781_jdsportsjx/,Nike x NOCTA Fleece Hoodie,15000,22000,31.8,12000,0,-3000,D,False,False,False
 https://www.global.jdsports.com/product/black-fila-corda/19755653_jdsportsjx/,Fila Corda,8000,13000,38.5,3500,0,-4500,D,False,False,False
 https://www.global.jdsports.com/product/blue-under-armour-tech-storm-jacket/19754950_jdsportsjx/,Under Armour Tech Storm Jacket,10000,14000,28.6,2800,0,-7200,D,False,False,False
 https://www.global.jdsports.com/product/blue-under-armour-vanish-woven-jacket/19752461_jdsportsjx/,Under Armour Vanish Woven Jacket,9000,17000,47.1,3500,0,-5500,D,False,False,False
@@ -501,6 +501,7 @@ https://www.global.jdsports.com/product/red-nike-varsity-t-shirt/19759802_jdspor
 https://www.global.jdsports.com/product/brown-nike-varsity-hoodie/19758251_jdsportsjx/,Nike Varsity Hoodie,9000,12000,25.0,3500,0,-5500,D,False,False,False
 https://www.global.jdsports.com/product/brown-jordan-jumpman-swoosh-t-shirt/19758183_jdsportsjx/,Jordan Jumpman Swoosh T-Shirt,3000,5600,46.4,2500,0,-500,D,False,False,False
 https://www.global.jdsports.com/product/black-nike-mercurial-vapor-17-club-tf/19757771_jdsportsjx/,Nike Mercurial Vapor 17 Club TF,6000,12000,50.0,8500,0,2500,D,False,False,False
+https://www.global.jdsports.com/product/blue-nike-x-nocta-fleece-hoodie/19755781_jdsportsjx/,Nike x NOCTA Fleece Hoodie,15000,22000,31.8,12000,0,-3000,D,False,False,False
 https://www.global.jdsports.com/product/green-adidas-originals-munich-93-woven-track-top/19747959_jdsportsjx/,adidas Originals Munich 93 Woven Track Top,8000,14000,42.9,8000,0,0,D,False,False,False
 https://www.global.jdsports.com/product/white-fred-perry-fine-stripe-t-shirt/19747028_jdsportsjx/,Fred Perry Fine Stripe T-Shirt,6000,11000,45.5,3500,0,-2500,D,False,False,False
 https://www.global.jdsports.com/product/pink-nike-challenger-7-shorts/19745911_jdsportsjx/,"Nike Challenger 7"" Shorts",4000,7600,47.4,2500,0,-1500,D,False,False,False
@@ -613,7 +614,6 @@ https://www.global.jdsports.com/product/brown-nike-tech-boreas-hoodie/19774982_j
 https://www.global.jdsports.com/product/green-adidas-originals-newcastle-united-fc-202627-goalkeeper-shorts/19772079_jdsportsjx/,adidas Originals Newcastle United FC 2026/27 Goalkeeper Shorts,5000,7600,34.2,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/grey-the-north-face-red-box-hoodie/19771309_jdsportsjx/,The North Face Red Box Hoodie,12000,18000,33.3,8500,0,-3500,D,False,False,False
 https://www.global.jdsports.com/product/black-columbia-stash-12-zip-jacket/19767707_jdsportsjx/,Columbia Stash 1/2 Zip Jacket,12000,20000,40.0,3500,0,-8500,D,False,False,False
-https://www.global.jdsports.com/product/blue-the-north-face-mountain-athletics-14-zip-poly-fleece-top/19767704_jdsportsjx/,The North Face Mountain Athletics 1/4 Zip Poly Fleece Top,12000,16000,25.0,4500,0,-7500,D,False,False,False
 https://www.global.jdsports.com/product/red-nike-atletico-madrid-strike-shirt/19765179_jdsportsjx/,Nike Atletico Madrid Strike Shirt,6000,10000,40.0,3500,0,-2500,D,False,False,False
 https://www.global.jdsports.com/product/white-puma-manchester-city-fc-202627-third-shirt/19764675_jdsportsjx/,PUMA Manchester City FC 2026/27 Third Shirt,18000,25000,28.0,2500,0,-15500,D,False,False,False
 https://www.global.jdsports.com/product/white-adidas-hyperboost-run/19760265_jdsportsjx/,adidas Hyperboost Run,14000,30000,53.3,0,0,0,?,False,False,False
@@ -630,7 +630,6 @@ https://www.global.jdsports.com/product/blue-adidas-olympique-lyon-tiro26-traini
 https://www.global.jdsports.com/product/blue-adidas-olympique-lyon-tiro26-training-shirt/19754068_jdsportsjx/,adidas Olympique Lyon Tiro26 Training Shirt,7000,9000,22.2,3500,0,-3500,D,False,False,False
 https://www.global.jdsports.com/product/green-adidas-celtic-fc-anthem-jacket/19753941_jdsportsjx/,adidas Celtic FC Anthem Jacket,12000,18000,33.3,3500,0,-8500,D,False,False,False
 https://www.global.jdsports.com/product/blue-puma-manchester-city-fc-warm-up-14-zip-top/19752304_jdsportsjx/,PUMA Manchester City FC Warm Up 1/4 Zip Top,10000,14000,28.6,3500,0,-6500,D,False,False,False
-https://www.global.jdsports.com/product/red-adidas-manchester-united-fc-stadium-track-top/19750778_jdsportsjx/,adidas Manchester United FC Stadium Track Top,14000,20000,30.0,3500,0,-10500,D,False,False,False
 https://www.global.jdsports.com/product/white-adidas-celtic-fc-202627-ls-match-home-shirt/19750058_jdsportsjx/,adidas Celtic FC 2026/27 LS Match Home Shirt,20000,26000,23.1,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/white-adidas-celtic-fc-202627-match-home-shirt/19750057_jdsportsjx/,adidas Celtic FC 2026/27 Match Home Shirt,18000,24000,25.0,3500,0,-14500,D,False,False,False
 https://www.global.jdsports.com/product/pink-nike-nigeria-2026-goalkeeper-shirt/19742867_jdsportsjx/,Nike Nigeria 2026 Goalkeeper Shirt,12000,18000,33.3,0,0,0,?,False,False,False
@@ -649,6 +648,7 @@ https://www.global.jdsports.com/product/white-puma-olympique-marseille-training-
 https://www.global.jdsports.com/product/yellow-nike-atletico-madrid-strike-shirt/19754031_jdsportsjx/,Nike Atletico Madrid Strike Shirt,6000,10000,40.0,3500,0,-2500,D,False,False,False
 https://www.global.jdsports.com/product/grey-adidas-aston-villa-fc-tiro-26-training-shorts/19752931_jdsportsjx/,adidas Aston Villa FC Tiro 26 Training Shorts,6000,7600,21.1,3500,0,-2500,D,False,False,False
 https://www.global.jdsports.com/product/black-nike-atletico-madrid-202627-away-shirt/19751496_jdsportsjx/,Nike Atletico Madrid 2026/27 Away Shirt,14000,18000,22.2,0,0,0,?,False,False,False
+https://www.global.jdsports.com/product/red-adidas-manchester-united-fc-stadium-track-top/19750778_jdsportsjx/,adidas Manchester United FC Stadium Track Top,14000,20000,30.0,3500,0,-10500,D,False,False,False
 https://www.global.jdsports.com/product/white-puma-ivory-coast-2026-away-shirt/19742765_jdsportsjx/,PUMA Ivory Coast 2026 Away Shirt,10000,17000,41.2,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/white-boss-chest-tape-t-shirt/19738527_jdsportsjx/,BOSS Chest Tape T-Shirt,4000,11800,66.1,3500,0,-500,D,False,False,False
 https://www.global.jdsports.com/product/red-puma-switzerland-2026-home-shirt/19729565_jdsportsjx/,PUMA Switzerland 2026 Home Shirt,14000,17000,17.6,3500,0,-10500,D,False,False,False
@@ -792,7 +792,6 @@ https://www.global.jdsports.com/product/blue-jordan-brooklyn-cuffed-joggers/1977
 https://www.global.jdsports.com/product/green-columbia-csc-mountain-fleece-jacket/19768428_jdsportsjx/,Columbia CSC Mountain Fleece Jacket,10000,20000,50.0,8500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/grey-the-north-face-mountain-athletics-poly-hoodie/19768198_jdsportsjx/,The North Face Mountain Athletics Poly Hoodie,12000,19000,36.8,3500,0,-8500,D,False,False,False
 https://www.global.jdsports.com/product/grey-the-north-face-mountain-athletics-poly-track-pants/19768041_jdsportsjx/,The North Face Mountain Athletics Poly Track Pants,9000,15000,40.0,3500,0,-5500,D,False,False,False
-https://www.global.jdsports.com/product/black-columbia-trailborne-padded-jacket/19767320_jdsportsjx/,Columbia Trailborne Padded Jacket,25000,40000,37.5,8500,0,-16500,D,False,False,False
 https://www.global.jdsports.com/product/grey-columbia-snowy-peak-hoodie/19767253_jdsportsjx/,Columbia Snowy Peak Hoodie,10000,16000,37.5,8500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/black-timberland-euro-hiker-leather/19765990_jdsportsjx/,Timberland Euro Hiker Leather,18000,31000,41.9,8500,0,-9500,D,False,False,False
 https://www.global.jdsports.com/product/grey-nike-varsity-shorts/19765874_jdsportsjx/,Nike Varsity Shorts,4000,9000,55.6,2500,0,-1500,D,False,False,False
@@ -910,20 +909,21 @@ https://www.global.jdsports.com/product/black-the-north-face-slider-all-over-pri
 https://www.global.jdsports.com/product/black-the-north-face-tnf-tag-relaxed-t-shirt/19770775_jdsportsjx/,The North Face TNF Tag Relaxed T-Shirt,5000,8000,37.5,2500,0,-2500,D,False,False,False
 https://www.global.jdsports.com/product/black-the-north-face-nse-track-pants/19768905_jdsportsjx/,The North Face NSE Track Pants,12000,23000,47.8,4500,0,-7500,D,False,False,False
 https://www.global.jdsports.com/product/grey-new-balance-1890/19768378_jdsportsjx/,New Balance 1890,14000,30000,53.3,0,0,0,?,False,False,False
-https://www.global.jdsports.com/product/black-berghaus-vaskye-jacket/19768160_jdsportsjx/,Berghaus Vaskye Jacket,24000,34000,29.4,8000,0,-16000,D,True,False,False
+https://www.global.jdsports.com/product/black-berghaus-vaskye-jacket/19768160_jdsportsjx/,Berghaus Vaskye Jacket,24000,34000,29.4,8000,0,-16000,D,False,False,False
 https://www.global.jdsports.com/product/blue-columbia-zero-rules-t-shirt/19767882_jdsportsjx/,Columbia Zero Rules T-Shirt,4000,6000,33.3,2500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/grey-columbia-hybrid-softshell-jacket/19767881_jdsportsjx/,Columbia Hybrid Softshell Jacket,13000,22000,40.9,8000,0,-5000,D,False,False,False
 https://www.global.jdsports.com/product/grey-columbia-stash-12-zip-jacket/19767787_jdsportsjx/,Columbia Stash 1/2 Zip Jacket,12000,20000,40.0,3500,0,-8500,D,False,False,False
 https://www.global.jdsports.com/product/green-columbia-helvetia-12-snap-fleece/19767713_jdsportsjx/,Columbia Helvetia 1/2 Snap Fleece,11000,15000,26.7,3500,0,-7500,D,False,False,False
 https://www.global.jdsports.com/product/blue-columbia-helvetia-summit-fleece/19767712_jdsportsjx/,Columbia Helvetia Summit Fleece,11000,15000,26.7,4500,0,-6500,D,False,False,False
 https://www.global.jdsports.com/product/black-columbia-snowy-peak-hoodie/19767709_jdsportsjx/,Columbia Snowy Peak Hoodie,10000,16000,37.5,8500,0,-1500,D,False,False,False
+https://www.global.jdsports.com/product/black-columbia-trailborne-padded-jacket/19767320_jdsportsjx/,Columbia Trailborne Padded Jacket,25000,40000,37.5,8500,0,-16500,D,False,False,False
 https://www.global.jdsports.com/product/blue-boss-waffle-cuff-joggers/19767177_jdsportsjx/,BOSS Waffle Cuff Joggers,8000,11800,32.2,6500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/green-boss-sense-joggers/19767172_jdsportsjx/,BOSS Sense Joggers,11000,19800,44.4,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/black-the-north-face-fontanales-reflective-jacket/19766844_jdsportsjx/,The North Face Fontanales Reflective Jacket,10000,20000,50.0,8500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/black-nike-air-max-goadome-low/19766338_jdsportsjx/,Nike Air Max Goadome Low,24000,33000,27.3,8500,0,-15500,D,False,False,False
 https://www.global.jdsports.com/product/black-adidas-originals-manchester-united-fc-eqt-12-zip-sweatshirt/19766312_jdsportsjx/,adidas Originals Manchester United FC EQT 1/2 Zip Sweatshirt,13000,17000,23.5,3500,0,-9500,D,False,False,False
 https://www.global.jdsports.com/product/red-nike-miler-jacket/19766056_jdsportsjx/,Nike Miler Jacket,8000,16000,50.0,3500,0,-4500,D,False,False,False
-https://www.global.jdsports.com/product/green-nike-street-fleece-overhead-hoodie/19765821_jdsportsjx/,Nike Street Fleece Overhead Hoodie,8000,13000,38.5,4500,0,-3500,D,True,False,False
+https://www.global.jdsports.com/product/green-nike-street-fleece-overhead-hoodie/19765821_jdsportsjx/,Nike Street Fleece Overhead Hoodie,8000,13000,38.5,4500,0,-3500,D,False,False,False
 https://www.global.jdsports.com/product/blue-adidas-originals-sst-gothic-denim-jeans/19765246_jdsportsjx/,adidas Originals SST Gothic Denim Jeans,11000,17000,35.3,8500,0,-2500,D,False,False,False
 https://www.global.jdsports.com/product/blue-adidas-originals-leeds-united-fc-202627-goalkeeper-shirt/19765235_jdsportsjx/,adidas Originals Leeds United FC 2026/27 Goalkeeper Shirt,10000,15000,33.3,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/grey-berghaus-essential-hoodie/19765102_jdsportsjx/,Berghaus Essential Hoodie,9000,13000,30.8,2800,0,-6200,D,False,False,False
@@ -964,8 +964,9 @@ https://www.global.jdsports.com/product/blue-the-north-face-vent-jacket/19760067
 https://www.global.jdsports.com/product/black-adidas-tiro-26-training-track-pants/19759886_jdsportsjx/,adidas Tiro 26 Training Track Pants,5600,7600,26.3,3500,0,-2100,D,False,False,False
 https://www.global.jdsports.com/product/red-nike-varsity-shorts/19759801_jdsportsjx/,Nike Varsity Shorts,4000,9000,55.6,2500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/blue-lacoste-large-croc-t-shirt/19759780_jdsportsjx/,Lacoste Large Croc T-Shirt,8000,12000,33.3,2500,0,-5500,D,False,False,False
+https://www.global.jdsports.com/product/black-the-north-face-graphic-oversized-t-shirt/19759752_jdsportsjx/,The North Face Graphic Oversized T-Shirt,4000,6000,33.3,2800,0,-1200,D,True,False,False
 https://www.global.jdsports.com/product/red-nike-mercurial-vapor-17-club-tf/19759636_jdsportsjx/,Nike Mercurial Vapor 17 Club TF,6000,12000,50.0,8500,0,2500,D,False,False,False
-https://www.global.jdsports.com/product/white-lacoste-colour-block-t-shirt/19759548_jdsportsjx/,Lacoste Colour Block T-Shirt,7000,14000,50.0,2500,0,-4500,D,True,False,False
+https://www.global.jdsports.com/product/white-lacoste-colour-block-t-shirt/19759548_jdsportsjx/,Lacoste Colour Block T-Shirt,7000,14000,50.0,2500,0,-4500,D,False,False,False
 https://www.global.jdsports.com/product/grey-nike-tech-fleece-full-zip-hoodie/19759275_jdsportsjx/,Nike Tech Fleece Full Zip Hoodie,15000,22000,31.8,4500,0,-10500,D,False,False,False
 https://www.global.jdsports.com/product/green-new-balance-ac-runner/19759083_jdsportsjx/,New Balance AC Runner,14000,24000,41.7,8500,0,-5500,D,False,False,False
 https://www.global.jdsports.com/product/grey-asics-core-colour-block-shorts/19758815_jdsportsjx/,ASICS Core Colour Block Shorts,5000,7000,28.6,2500,0,-2500,D,False,False,False
@@ -987,7 +988,6 @@ https://www.global.jdsports.com/product/blue-boss-waffle-shorts/19755654_jdsport
 https://www.global.jdsports.com/product/blue-jordan-basketball-vest/19755578_jdsportsjx/,Jordan Basketball Vest,5000,9000,44.4,4500,0,-500,D,False,False,False
 https://www.global.jdsports.com/product/purple-adidas-originals-northern-ireland-2026-goalkeeper-shirt/19755175_jdsportsjx/,adidas Originals Northern Ireland 2026 Goalkeeper Shirt,10000,15000,33.3,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/black-new-balance-2010/19755165_jdsportsjx/,New Balance 2010,16000,28000,42.9,0,0,0,?,False,False,False
-https://www.global.jdsports.com/product/blue-adidas-originals-scotland-2026-goalkeeper-shirt/19755065_jdsportsjx/,adidas Originals Scotland 2026 Goalkeeper Shirt,12000,15000,20.0,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/blue-nike-england-energy-jacket/19754750_jdsportsjx/,Nike England Energy Jacket,14000,18000,22.2,3500,0,-10500,D,False,False,False
 https://www.global.jdsports.com/product/blue-nike-festival-20-jacket/19754309_jdsportsjx/,Nike Festival 2.0 Jacket,8000,16000,50.0,3500,0,-4500,D,False,False,False
 https://www.global.jdsports.com/product/black-nike-tech-mix-full-zip-hoodie/19754104_jdsportsjx/,Nike Tech Mix Full Zip Hoodie,17000,22000,22.7,8500,0,-8500,D,False,False,False
@@ -1007,7 +1007,6 @@ https://www.global.jdsports.com/product/blue-nike-festival-20-t-shirt/19752613_j
 https://www.global.jdsports.com/product/orange-nike-miler-shorts/19752606_jdsportsjx/,Nike Miler Shorts,4000,7000,42.9,3500,0,-500,D,False,False,False
 https://www.global.jdsports.com/product/black-new-balance-runner-t-shirt/19752504_jdsportsjx/,New Balance Runner T-Shirt,2000,6400,68.8,1200,0,-800,D,False,False,False
 https://www.global.jdsports.com/product/white-fred-perry-striped-polo-shirt/19752485_jdsportsjx/,Fred Perry Striped Polo Shirt,11000,19000,42.1,3500,0,-7500,D,False,False,False
-https://www.global.jdsports.com/product/brown-adidas-originals-handball-spezial/19752203_jdsportsjx/,adidas Originals Handball Spezial,12000,18000,33.3,8500,0,-3500,D,False,False,False
 https://www.global.jdsports.com/product/blue-nike-world-tour-shorts/19751575_jdsportsjx/,Nike World Tour Shorts,3000,7600,60.5,2500,0,-500,D,False,False,False
 https://www.global.jdsports.com/product/black-jordan-23-star-t-shirt/19751447_jdsportsjx/,Jordan 23 Star T-Shirt,4000,7600,47.4,2500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/black-nike-stride-plus-shorts/19750986_jdsportsjx/,Nike Stride Plus Shorts,5000,12000,58.3,2500,0,-2500,D,False,False,False
@@ -1057,7 +1056,6 @@ https://www.global.jdsports.com/product/blue-reebok-milton-poly-t-shirt/19742573
 https://www.global.jdsports.com/product/grey-nike-tech-utility-track-pants/19742561_jdsportsjx/,Nike Tech Utility Track Pants,12000,24000,50.0,3500,0,-8500,D,False,False,False
 https://www.global.jdsports.com/product/grey-nike-tech-mix-joggers/19742541_jdsportsjx/,Nike Tech Mix Joggers,10000,19000,47.4,3500,0,-6500,D,False,False,False
 https://www.global.jdsports.com/product/pink-under-armour-vanish-seamless-t-shirt/19742402_jdsportsjx/,Under Armour Vanish Seamless T-Shirt,4000,8200,51.2,2500,0,-1500,D,False,False,False
-https://www.global.jdsports.com/product/grey-lacoste-croc-woven-tape-shorts/19742398_jdsportsjx/,Lacoste Croc Woven Tape Shorts,6000,13000,53.8,3500,0,-2500,D,False,False,False
 https://www.global.jdsports.com/product/blue-under-armour-woven-camo-shorts/19742380_jdsportsjx/,Under Armour Woven Camo Shorts,3000,6400,53.1,2500,0,-500,D,False,False,False
 https://www.global.jdsports.com/product/black-adidas-originals-japan-og-track-top/19742335_jdsportsjx/,adidas Originals Japan OG Track Top,8000,17000,52.9,8500,0,500,D,False,False,False
 https://www.global.jdsports.com/product/white-nike-netherlands-2026-away-shirt/19742265_jdsportsjx/,Nike Netherlands 2026 Away Shirt,12000,18000,33.3,0,0,0,?,False,False,False
@@ -1096,7 +1094,6 @@ https://www.global.jdsports.com/product/brown-under-armour-tech-embossed-shorts/
 https://www.global.jdsports.com/product/yellow-adidas-jamaica-2026-pre-match-home-shirt/19736993_jdsportsjx/,adidas Jamaica 2026 Pre Match Home Shirt,6000,12000,50.0,8500,0,2500,D,False,False,False
 https://www.global.jdsports.com/product/black-adidas-jamaica-26-x-bob-marley-away-jersey/19736991_jdsportsjx/,adidas Jamaica 26 X Bob Marley Away Jersey,8000,17000,52.9,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/black-nike-swoosh-link-fade-swim-shorts/19736770_jdsportsjx/,Nike Swoosh Link Fade Swim Shorts,5000,8400,40.5,0,0,0,?,False,False,False
-https://www.global.jdsports.com/product/black-nike-street-fleece-joggers/19735915_jdsportsjx/,Nike Street Fleece Joggers,9000,11000,18.2,3500,0,-5500,D,True,False,False
 https://www.global.jdsports.com/product/white-adidas-audi-f1-dna-graphic-t-shirt/19735281_jdsportsjx/,adidas Audi F1 Dna Graphic T-shirt,5000,7000,28.6,3500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/yellow-adidas-jamaica-2026-home-shirt/19735270_jdsportsjx/,adidas Jamaica 2026 Home Shirt,12000,17000,29.4,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/blue-berghaus-stanope-shorts/19735199_jdsportsjx/,Berghaus Stanope Shorts,4000,9000,55.6,0,0,0,?,False,False,False
@@ -1121,6 +1118,7 @@ https://www.global.jdsports.com/product/green-jordan-flight-hooded-bomber-jacket
 https://www.global.jdsports.com/product/green-nike-air-max-woven-jacket/19730463_jdsportsjx/,Nike Air Max Woven Jacket,10000,23000,56.5,8000,0,-2000,D,False,False,False
 https://www.global.jdsports.com/product/red-puma-portugal-2026-ronaldo-7-home-shirt/19730208_jdsportsjx/,PUMA Portugal 2026 Ronaldo #7 Home Shirt,14000,20000,30.0,8000,0,-6000,D,False,False,False
 https://www.global.jdsports.com/product/black-adidas-originals-celtic-fc-irish-origins-t-shirt/19729393_jdsportsjx/,adidas Originals Celtic FC Irish Origins T-Shirt,6000,9000,33.3,2500,0,-3500,D,False,False,False
+https://www.global.jdsports.com/product/blue-asics-road-seamless-t-shirt/19727417_jdsportsjx/,ASICS Road Seamless T-Shirt,6000,9800,38.8,2500,0,-3500,D,True,False,False
 https://www.global.jdsports.com/product/white-nike-tennis-hoodie/19726882_jdsportsjx/,Nike Tennis Hoodie,8000,16000,50.0,3500,0,-4500,D,False,False,False
 https://www.global.jdsports.com/product/green-new-era-nfl-green-bay-packers-jersey/19726766_jdsportsjx/,New Era NFL Green Bay Packers Jersey,4000,10400,61.5,2500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/blue-new-era-mlb-new-york-yankees-fleece-joggers/19726758_jdsportsjx/,New Era MLB New York Yankees Fleece Joggers,5000,9600,47.9,3500,0,-1500,D,False,False,False
@@ -1179,7 +1177,7 @@ https://www.global.jdsports.com/product/white-jordan-air-1-low/16586788_jdsports
 https://www.global.jdsports.com/product/black-under-armour-heatgear-compression-vest/16453497_jdsportsjx/,Under Armour HeatGear Compression Vest,3000,6400,53.1,2000,0,-1000,D,False,False,False
 https://www.global.jdsports.com/product/black-the-north-face-nuptse-1996-jacket/16199425_jdsportsjx/,The North Face Nuptse 1996 Jacket,40000,63000,36.5,18000,0,-22000,D,False,False,False
 https://www.global.jdsports.com/product/off-white-reebok-club-c-revenge/19771127_jdsportsjx/,Reebok Club C Revenge,7000,15000,53.3,4500,0,-2500,D,False,False,False
-https://www.global.jdsports.com/product/black-new-balance-fresh-foam-410v9/19770361_jdsportsjx/,New Balance Fresh Foam 410v9,8000,14000,42.9,6500,0,-1500,D,True,False,False
+https://www.global.jdsports.com/product/black-new-balance-fresh-foam-410v9/19770361_jdsportsjx/,New Balance Fresh Foam 410v9,8000,14000,42.9,6500,0,-1500,D,False,False,False
 https://www.global.jdsports.com/product/blue-adidas-hyperboost-euphoria-lt/19768713_jdsportsjx/,adidas Hyperboost Euphoria LT,12000,22000,45.5,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/brown-adidas-hyperboost-euphoria-lt/19768711_jdsportsjx/,adidas Hyperboost Euphoria LT,12000,22000,45.5,0,0,0,?,False,False,False
 https://www.global.jdsports.com/product/grey-fila-cress/19766275_jdsportsjx/,Fila Cress,5000,11000,54.5,4500,0,-500,D,False,False,False
@@ -1195,6 +1193,7 @@ https://www.global.jdsports.com/product/white-new-balance-ac-runner/19755580_jds
 https://www.global.jdsports.com/product/blue-new-balance-1906-tech/19755377_jdsportsjx/,New Balance 1906 Tech,16000,28000,42.9,8500,0,-7500,D,False,False,False
 https://www.global.jdsports.com/product/black-new-balance-1906a/19755161_jdsportsjx/,New Balance 1906A,16000,28000,42.9,8000,0,-8000,D,False,False,False
 https://www.global.jdsports.com/product/white-nike-air-force-1-canvas/19752695_jdsportsjx/,Nike Air Force 1 Canvas,14000,24000,41.7,4500,0,-9500,D,False,False,False
+https://www.global.jdsports.com/product/brown-adidas-originals-handball-spezial/19752203_jdsportsjx/,adidas Originals Handball Spezial,12000,18000,33.3,8500,0,-3500,D,False,False,False
 https://www.global.jdsports.com/product/white-adidas-originals-superstar-ii/19751998_jdsportsjx/,adidas Originals Superstar II,11000,19000,42.1,8500,0,-2500,D,False,False,False
 https://www.global.jdsports.com/product/grey-nike-air-max-90-drift/19750401_jdsportsjx/,Nike Air Max 90 Drift,17000,27000,37.0,8500,0,-8500,D,False,False,False
 https://www.global.jdsports.com/product/blue-nike-ava-x/19750316_jdsportsjx/,Nike AVA X,12000,22000,45.5,0,0,0,?,False,False,False
